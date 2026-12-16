@@ -1,0 +1,165 @@
+.app-modal {
+  border: none;
+  padding: 0;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-md);
+  inline-size: min(560px, calc(100dvw - 32px));
+  max-block-size: calc(100dvh - 32px);
+  overflow-y: auto;
+}
+
+.app-modal::backdrop {
+  background-color: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(3px);
+}
+
+.app-modal__panel {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.app-modal__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.app-modal__title {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--text-navy);
+}
+
+.app-modal__subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-block-start: 2px;
+}
+
+.app-modal__close {
+  display: grid;
+  place-items: center;
+  inline-size: 32px;
+  block-size: 32px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+}
+
+.app-modal__close:hover {
+  background-color: var(--bg-subtle);
+  color: var(--text-navy);
+}
+
+.app-modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.app-modal__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.app-modal__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.app-modal__field span {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-navy);
+}
+
+.app-modal__field input,
+.app-modal__field select,
+.app-modal__field textarea {
+  padding: 9px 12px;
+  border-radius: 9px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  font-size: 13.5px;
+  color: var(--text-primary);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.app-modal__field input:focus,
+.app-modal__field select:focus,
+.app-modal__field textarea:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px var(--accent-ring);
+}
+
+.app-modal__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-block-start: 8px;
+  border-block-start: 1px solid var(--border-light);
+}
+
+.app-modal__btn {
+  padding: 9px 16px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+  border: 1px solid transparent;
+  transition: all 0.16s ease;
+}
+
+.app-modal__btn--secondary {
+  background-color: var(--bg-surface);
+  border-color: var(--border-subtle);
+  color: var(--text-secondary);
+}
+
+.app-modal__btn--secondary:hover {
+  background-color: var(--bg-subtle);
+  color: var(--text-navy);
+}
+
+.app-modal__btn--primary {
+  background-color: var(--accent-primary);
+  color: #ffffff;
+  box-shadow: var(--shadow-purple);
+}
+
+.app-modal__btn--primary:hover {
+  background-color: var(--accent-primary-hover);
+}
+
+.detail-meta-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13.5px;
+  color: var(--text-secondary);
+}
+
+.detail-notes-box {
+  padding: 12px;
+  border-radius: 9px;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-light);
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+@media (max-width: 560px) {
+  .app-modal__grid {
+    grid-template-columns: 1fr;
+  }
+}

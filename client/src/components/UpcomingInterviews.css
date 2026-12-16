@@ -1,0 +1,138 @@
+.interviews-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  box-shadow: var(--shadow-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.interviews-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.interviews-card__title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-navy);
+}
+
+.interviews-card__subtitle {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin-block-start: 2px;
+}
+
+.interviews-card__link-btn {
+  border: none;
+  background: none;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--accent-primary);
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.interviews-card__link-btn:hover {
+  background-color: var(--accent-soft);
+}
+
+.interviews-card__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.interviews-card__item {
+  padding: 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  background-color: var(--bg-canvas);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.interviews-card__item:hover {
+  border-color: var(--accent-border);
+  background-color: #fbfaff;
+}
+
+.interviews-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.interviews-card__company {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-inline-size: 0;
+}
+
+.interviews-card__badge {
+  inline-size: 34px;
+  block-size: 34px;
+  border-radius: 9px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.interviews-card__company-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-navy);
+}
+
+.interviews-card__round {
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+.interviews-card__prep {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+.interviews-card__prep--ready {
+  background-color: var(--status-offer-bg);
+  color: var(--status-offer-text);
+}
+
+.interviews-card__prep--progress {
+  background-color: var(--accent-soft);
+  color: var(--accent-primary);
+}
+
+.interviews-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.interviews-card__meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
